@@ -1,0 +1,11 @@
+# noahjordan-dev42 local ignores (2ce096)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+coverage.xml
+.ruff_cache/
